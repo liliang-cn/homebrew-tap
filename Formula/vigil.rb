@@ -1,12 +1,12 @@
 class Vigil < Formula
   desc "Keep a Mac running with the lid closed, and say so when it can't"
   homepage "https://github.com/liliang-cn/vigil"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   # 一个 universal 二进制同时覆盖 Apple Silicon 和 Intel，不用分两份 URL。
-  url "https://github.com/liliang-cn/vigil/releases/download/v0.1.0/vigil_0.1.0_darwin_universal.tar.gz"
-  sha256 "61f0f244a12836a8727c978f34f93b0ab22dd1fc2d9f94a48b6025e9fafaa610"
+  url "https://github.com/liliang-cn/vigil/releases/download/v0.1.1/vigil_0.1.1_darwin_universal.tar.gz"
+  sha256 "02dffaebecc974767e58967150b3d81345c08fa253b33b758a6090cbc3053bcc"
 
   depends_on :macos
 
@@ -39,9 +39,10 @@ class Vigil < Formula
     EOS
   end
 
+  # 只验装没装上。formula 的测试不该去探硬件 —— 电源、盖子、显示器
+  # 在构建机和沙箱里都不是真实的，探出来的结论没有意义。
   test do
-    assert_match "0.1.0", shell_output("#{bin}/vigil version")
-    # status 在任何机器上都该能跑出结论，不依赖有没有电池或外接屏。
-    assert_match(/合盖/, shell_output("#{bin}/vigil status"))
+    assert_match "0.1.1", shell_output("#{bin}/vigil version")
+    assert_match "合上盖子", shell_output("#{bin}/vigil help")
   end
 end
