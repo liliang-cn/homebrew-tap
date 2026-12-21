@@ -1,9 +1,27 @@
 # liliang-cn/homebrew-tap
 
-Homebrew tap for [TagIt](https://github.com/liliang-cn/tagit) — an open-source, self-hosted Claude Tag.
+Homebrew tap for projects by [liliang-cn](https://github.com/liliang-cn):
+
+## CortexDB
+
+Local-first AI memory, vector search, RAG, and RDF/SPARQL knowledge graph in one SQLite file. Installs `cortexdb`, `cortexdb-mcp-stdio`, and `cortexdb-grpc`.
 
 ```sh
-brew install --HEAD liliang-cn/tap/tagit
+brew install liliang-cn/tap/cortexdb
 ```
 
-Installs the `tagit` CLI and `tagitd` daemon (builds from `main`; requires Go).
+## TagIt
+
+Daemon-first orchestrator for coding-agent CLIs (`tagit` and `tagitd`).
+
+```sh
+brew install liliang-cn/tap/tagit
+```
+
+## Vigil
+
+Keep a Mac running with the lid closed.
+
+```sh
+brew install liliang-cn/tap/vigil
+```
