@@ -1,69 +1,69 @@
 class Cortexdb < Formula
   desc "Local-first AI memory, vector search, RAG, and RDF/SPARQL knowledge graph in one SQLite file"
   homepage "https://github.com/liliang-cn/cortexdb"
-  version "2.188.3"
+  version "2.189.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-darwin-arm64", using: :nounzip
-      sha256 "c6d1bb3f94937304ebe63464efc5e06f960e951ec3734799b54568915cf192b3"
+      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-darwin-arm64", using: :nounzip
+      sha256 "cc214628462c952d2751658da5ef54145547238268f691e2add4555aa7ebcf55"
 
       resource "cortexdb-mcp-stdio" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-mcp-darwin-arm64", using: :nounzip
-        sha256 "015dce6f84e0a061a12764dd8db0e6fa748f43a7e0ba93a4c7526cd14773c8bd"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-mcp-darwin-arm64", using: :nounzip
+        sha256 "4a0e23e815a0908b8ad1372a26669544fb9c29241b8949f734ac4928011d2e7b"
       end
 
       resource "cortexdb-grpc" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-grpc_darwin_arm64.tar.gz"
-        sha256 "83c5184cd9a2a0e522f665bc2d242a14b3a29f41fcaa9f47d72d073489cf2e64"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-grpc_darwin_arm64.tar.gz"
+        sha256 "fed8cc4b6eab685ca791a974e81ae8212856ec2df6734c6662579b919a697443"
       end
     end
 
     on_intel do
-      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-darwin-amd64", using: :nounzip
-      sha256 "a2d38a7c5d3f629588cfdc75b9d8ca81d18519c83850b714086fbf970c2d9475"
+      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-darwin-amd64", using: :nounzip
+      sha256 "0eb41a1a4321dc416ec03fcad71f30ff70bf290300bac7d3a78e685185345bf5"
 
       resource "cortexdb-mcp-stdio" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-mcp-darwin-amd64", using: :nounzip
-        sha256 "3c932c12e24457892636313a89385309c88c15c8813dcb8b8d7b2668b7674332"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-mcp-darwin-amd64", using: :nounzip
+        sha256 "528b5216b04996f332b21fd96aee74c9ddaead41aa392725845b606ece18ad28"
       end
 
       resource "cortexdb-grpc" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-grpc_darwin_amd64.tar.gz"
-        sha256 "83f9e48ecbeae6779d21839b863e9ec4ace40c58387295f405064419b364cb50"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-grpc_darwin_amd64.tar.gz"
+        sha256 "91caaf663ee2b5ada054987324b4257ae3585d7c3933956f3a2654c1120dbb9e"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-linux-arm64", using: :nounzip
-      sha256 "2872e31b7569935fbfa7395c4c909758588e4af26630c958ae6ce79739f9e870"
+      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-linux-arm64", using: :nounzip
+      sha256 "5006b2bf6af0ac7d18478be3de074986198f73883e245562c08c93a9349c753e"
 
       resource "cortexdb-mcp-stdio" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-mcp-linux-arm64", using: :nounzip
-        sha256 "290a66b4b332edc68152de8b69ebfc6e75ea73ea3c8f9aa7ba805b99df859786"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-mcp-linux-arm64", using: :nounzip
+        sha256 "a8730766cdaa2a9e02b91acda7c1706062409703e402cd3da3b0a2d1a1c40512"
       end
 
       resource "cortexdb-grpc" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-grpc_linux_arm64.tar.gz"
-        sha256 "ab8d52c0f335651355a0a195b7cfa371e5feddce760bebbe8cfb6107398e09e5"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-grpc_linux_arm64.tar.gz"
+        sha256 "9828e6b804a8ff20015c46da95ca9405ddad032810d0fb8443d69fe27c985c2f"
       end
     end
 
     on_intel do
-      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-linux-amd64", using: :nounzip
-      sha256 "edba2464fb8990996be9062a45a003af71fba7774e8d89c6115bb8ef6be5ddc0"
+      url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-linux-amd64", using: :nounzip
+      sha256 "9f500e73740f0575b932353ea3996472826ca9bcf462735dac94ca670a0260b1"
 
       resource "cortexdb-mcp-stdio" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-mcp-linux-amd64", using: :nounzip
-        sha256 "c9e8bc158b93f7a0d818b2514409e5bc0ce8891c2d523e96f5de2f86f53d07ac"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-mcp-linux-amd64", using: :nounzip
+        sha256 "e43c91b22828d01c0cbb7b177b6c1adb436032fa48c8f75fa99aa1ceb76171da"
       end
 
       resource "cortexdb-grpc" do
-        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.188.3/cortexdb-grpc_linux_amd64.tar.gz"
-        sha256 "c9db936921f3b9d8ecb5bbb6a6519f896fc5b275d4828ea07a6fbda453969130"
+        url "https://github.com/liliang-cn/cortexdb/releases/download/v2.189.0/cortexdb-grpc_linux_amd64.tar.gz"
+        sha256 "94127fc18a33c5ea51e4b18e6406c2217a5450c49011e342c4fd141694868aa0"
       end
     end
   end
